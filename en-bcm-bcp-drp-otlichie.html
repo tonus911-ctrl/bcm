@@ -111,7 +111,7 @@
           "name": "What is a BCP stress test?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A test of the plan under near-extreme conditions: several dependencies fail at once, some people are unavailable and time is short. The aim is to find the point where the plan breaks; passing the test is not the goal."
+            "text": "A test of the plan under near-extreme conditions: several dependencies fail at once, some people are unavailable and time is short. The aim is to find the point where the plan breaks."
           }
         },
         {
@@ -204,7 +204,7 @@
 <div class="article">
 
 <h2 id="rasshifrovka">What the abbreviations stand for</h2>
-<p data-def="1">BCP stands for Business Continuity Plan. It sets out who acts and in what order so that critical processes continue during a disruption. DRP stands for Disaster Recovery Plan, the plan for recovering IT systems and data after a failure. The BCP covers business processes and people, the DRP covers infrastructure; both are part of the business continuity management system (BCM).</p>
+<p data-def="1">BCP stands for Business Continuity Plan, also called a <a href="en-plan-nepreryvnosti-biznesa.html">BCP plan</a>. It sets out who acts and in what order so that critical processes continue during a disruption. DRP stands for Disaster Recovery Plan, the plan for recovering IT systems and data after a failure. The BCP covers business processes and people, the DRP covers infrastructure; both are part of the business continuity management system (BCM).</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Abbreviation</th><th>Full name</th><th>What it means in practice</th></tr></thead>
 <tbody>
@@ -219,7 +219,7 @@
 </table></div>
 
 <h2 id="korotko">How they are linked: nested levels</h2>
-<p>These approaches do not compete. They are circles nested inside one another. Each circle is narrower than the one around it and solves a narrower task.</p>
+<p>These approaches are circles nested inside one another. Each circle is narrower than the one around it and solves a narrower task.</p>
 <ul>
   <li><b>Risk management</b> is the widest circle. It identifies and reduces all kinds of risk the company faces, from currency risk to reputational risk.</li>
   <li><b>BCM</b> is the part of risk management that answers one question: how to keep working when something has already happened.</li>
@@ -247,8 +247,8 @@
 <h2 id="granica">BCP and DRP: where the boundary lies</h2>
 <p>The boundary lies where technology ends and obligations to the client begin. The easiest way to see it is with three test questions.</p>
 <p><b>Question one. What does the company do in the hours while the systems are being restored?</b> If there is no answer, you have a DRP and no BCP. Even in the most optimistic scenario, recovery takes hours, and all that time the business has to keep working somehow: take orders on paper, serve clients in a backup environment, shift the workload to another office.</p>
-<p><b>Question two. Who says what to clients, staff and the regulator?</b> Crisis communications sit entirely in the BCP. No technical procedure covers them, and this is where the second, reputational, damage most often happens.</p>
-<p><b>Question three. What if IT has nothing to do with it?</b> A fire at the warehouse, no access to the office, the departure of a key employee, the failure of a sole supplier, blocked payments to a counterparty. By definition, a DRP does not cover such scenarios, yet they account for a significant share of real continuity disruptions.</p>
+<p><b>Question two. Who says what to clients, staff and the regulator?</b> Crisis communications sit entirely in the BCP. Technical procedures leave them out, although this is where the second, reputational, damage most often happens.</p>
+<p><b>Question three. What if IT has nothing to do with it?</b> A fire at the warehouse, no access to the office, the departure of a key employee, the failure of a sole supplier, blocked payments to a counterparty. By definition, such scenarios lie outside a DRP, yet they account for a significant share of real continuity disruptions.</p>
 <p>The opposite case is rarer, but it happens too: a company writes a polished BCP with processes and communications, and it contains no technical targets at all. During an incident it turns out that the business expects recovery within two hours, while backups run once a day and physically cannot meet that target. That is why both documents are prepared together, and their target time frames must match.</p>
 <div class="callout"><b>Where to start linking them.</b> The BCP structure and a docx template are covered on the <a href="en-plan-nepreryvnosti-biznesa.html">business continuity plan</a> page, and the IT recovery procedure on the <a href="en-plan-avariynogo-vosstanovleniya.html">disaster recovery plan (DRP)</a> page. The target time frames in both documents come from one <a href="matrica-rto-rpo.html">RTO and RPO matrix (in Russian)</a>.</div>
 <h2 id="primer">One incident, broken down by role</h2>
@@ -270,10 +270,10 @@
 
 <h2 id="metriki">RTO, RPO, MTPD and MBCO</h2>
 <p>Four metrics where business expectations and technical capabilities most often diverge.</p>
-<p><b>RTO, recovery time objective.</b> How quickly a process or system must be back in operation. The business sets it on the basis of calculation; it should not be left to technical staff to set as an afterthought.</p>
+<p><b>RTO, recovery time objective.</b> How quickly a process or system must be back in operation. The business sets it on the basis of calculation, and technical staff then deliver that figure.</p>
 <p><b>RPO, recovery point objective.</b> How much data it is acceptable to lose. It is measured in time: an RPO of four hours means that in an outage the company is ready to lose the data from the last four hours of work. This metric directly determines how often backups are made and what the solution costs.</p>
 <p><b>MTPD (maximum tolerable period of disruption).</b> This is the period after which the damage from a stopped process becomes unacceptable for the company: it loses its licence, a key client or the ability to recover. The RTO must always be shorter than the MTPD, otherwise the plan is meaningless.</p>
-<p><b>MBCO, minimum acceptable level of service.</b> It sets how much service the company commits to keep up in crisis mode, which goes beyond a simple “working or not”. For example, handling at least 40% of the normal payment flow. This metric turns the plan from a yes-or-no switch into something you can manage.</p>
+<p><b>MBCO, minimum acceptable level of service.</b> It sets how much service the company commits to keep up in crisis mode. For example, handling at least 40% of the normal payment flow. This metric turns the plan from a yes-or-no switch into something you can manage.</p>
 <div class="callout"><b>Consistency check.</b> Take any critical process and compare two figures: the RTO set by the business and the actual switchover time that the technical side delivers. If the second is longer than the first, the plan does not work, however many pages it has.</div>
 
 <h2 id="kto">Who is responsible for what</h2>
@@ -299,7 +299,7 @@
 <p>BCP and DRP usually live in separate documents, and nobody checks their numbers against each other. One table makes the check possible: each row is a service, the business requirements sit on the left and what IT delivers sits on the right.</p><div class="table-wrap"><table class="cmp"><thead><tr><th>Block</th><th>Fields</th><th>Who fills it in</th></tr></thead><tbody><tr><td>Service (BCP)</td><td>Service or process, owner, MTPD, RTO, RPO, MBCO</td><td>Process owner, based on the BIA</td></tr><tr><td>Workaround (BCP)</td><td>How to work without the system, people and site, external suppliers</td><td>Process owner</td></tr><tr><td>Recovery (DRP)</td><td>IT systems behind the service, their RTO, recovery procedure, person responsible</td><td>IT department</td></tr><tr><td>Check</td><td>Reference to the plan, date of the last test, result</td><td>BCM coordinator</td></tr></tbody></table></div><p>The main check: the system RTO is no longer than the service RTO. If it is longer, IT recovery cannot keep up with the business, and you either speed up recovery or strengthen the workaround. The second check: every row has a test date, and the time from the last test matters more than the time written in the plan.</p><div class="inset"><p><b>Download.</b> A table for 40 services with three completed examples. The cell turns red if the system RTO is longer than the service RTO, and the Summary sheet counts the gaps and the services without a test. Xlsx, in Russian.</p><div class="btns"><a class="btn navy" href="files/bcp-drp-edinaya-tablica.xlsx" download>Download xlsx (bcp-drp-edinaya-tablica.xlsx, in Russian)</a></div><p class="note">RTO and RPO values come from the <a href="en-bia-analiz-vozdeystviya.html">business impact analysis</a>. No registration, no forms.</p></div>
 <h2 id="oshibki">Five common mistakes</h2>
 <p><b>Treating the DRP as enough.</b> The most common mistake. The company orders a disaster recovery plan, ticks the “we have a plan” box and finds the gap only during a real incident.</p>
-<p><b>Setting the RTO without calculation.</b> The figure comes from general considerations instead of a business impact analysis. As a result, the company either overpays for redundancy of processes whose downtime is tolerable, or fails to provide redundancy for what is truly critical.</p>
+<p><b>Setting the RTO without calculation.</b> The figure comes from general considerations, and the business impact analysis is skipped. As a result, the company either overpays for redundancy of processes whose downtime is tolerable, or fails to provide redundancy for what is truly critical.</p>
 <p><b>Different time frames in the BCP and DRP.</b> The business wrote down two hours, the technical side delivers eight. The gap shows up at the very first test, if testing is done at all.</p>
 <p><b>Forgetting non-IT scenarios.</b> Loss of access to premises, loss of a key employee, supplier failure. These scenarios have no technical solution and need organisational arrangements made in advance.</p>
 <p><b>A plan without an owner.</b> The document exists, but no specific person is responsible for it, so it is not updated and goes out of date within a year.</p>
@@ -310,7 +310,7 @@
 <p><b>Which comes first, the BCP or the DRP?</b> First a business impact analysis, which shows the critical processes and the acceptable time frames. Then the BCP, which sets the requirements. The DRP is written to requirements that are already known; otherwise the technical time frames are pulled out of thin air.</p>
 <p><b>How is BCM linked to information security?</b> Information security prevents and detects an attack; BCM keeps the company working if the attack succeeds. These are neighbouring functions with shared scenarios. More in the article <a href="en-bcm-i-zashchita-dannyh.html">BCM and data protection</a>.</p>
 <p><b>Does a small company need a BCP?</b> Yes, but only a few pages long. A small business has few critical processes, and a plan for them takes one working day to write. Having no plan costs more.</p>
-<p><b>What is a BCP stress test?</b> A test of the plan under near-extreme conditions: several dependencies fail at once, some people are unavailable and time is short. The aim is to find the point where the plan breaks; passing the test is not the goal.</p>
+<p><b>What is a BCP stress test?</b> A test of the plan under near-extreme conditions: several dependencies fail at once, some people are unavailable and time is short. The aim is to find the point where the plan breaks.</p>
 
 
 <div class="inset cta">

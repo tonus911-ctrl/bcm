@@ -11,8 +11,8 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Business continuity: what it is in plain language and where to start</title>
-<meta name="description" content="What business continuity (BCM) is in plain language: keeping critical processes running in a disruption. How it differs from backup, how to assess risks, where to start.">
+<title>Business continuity management (BCM) in plain language</title>
+<meta name="description" content="Business continuity management (BCM) is the system that keeps critical processes running in a disruption. What it is, the BCM cycle, BIA, the plan, exercises, ONiVD.">
 <meta name="keywords" content="operational continuity, ensuring operational continuity, business continuity, BCM, business continuity management, what is BCM, business resilience">
 <meta name="author" content="Evgeny Telenkov">
 <meta name="robots" content="index, follow">
@@ -23,14 +23,14 @@
 <meta name="yandex-verification" content="6b8108f8673d1707">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://bcm.risk-place.ru/en-nepreryvnost-biznesa.html">
-<meta property="og:title" content="Business continuity: what it is in plain language and where to start">
-<meta property="og:description" content="What business continuity (BCM) is in plain language: keeping critical processes running in a disruption. How it differs from backup, how to assess risks, where to start.">
+<meta property="og:title" content="Business continuity management (BCM) in plain language">
+<meta property="og:description" content="Business continuity management (BCM) is the system that keeps critical processes running in a disruption. What it is, the BCM cycle, BIA, the plan, exercises, ONiVD.">
 <meta property="og:image" content="https://bcm.risk-place.ru/en-nepreryvnost-biznesa.png">
 <meta property="og:site_name" content="risk-place.ru">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Business continuity: what it is in plain language and where to start">
-<meta name="twitter:description" content="What business continuity (BCM) is in plain language: keeping critical processes running in a disruption. How it differs from backup, how to assess risks, where to start.">
+<meta name="twitter:title" content="Business continuity management (BCM) in plain language">
+<meta name="twitter:description" content="Business continuity management (BCM) is the system that keeps critical processes running in a disruption. What it is, the BCM cycle, BIA, the plan, exercises, ONiVD.">
 <meta name="twitter:image" content="https://bcm.risk-place.ru/en-nepreryvnost-biznesa.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -43,8 +43,8 @@
     {
       "@type": "Article",
       "@id": "https://bcm.risk-place.ru/en-nepreryvnost-biznesa.html#article",
-      "headline": "Business continuity: what it is in plain language and where to start",
-      "description": "What business continuity (BCM) is in plain language: keeping critical processes running in a disruption. How it differs from backup, how to assess risks, where to start.",
+      "headline": "Business continuity management (BCM) in plain language",
+      "description": "Business continuity management (BCM) is the system that keeps critical processes running in a disruption. What it is, the BCM cycle, BIA, the plan, exercises, ONiVD.",
       "image": "https://bcm.risk-place.ru/nepreryvnost-biznesa.png",
       "datePublished": "2026-06-26",
       "dateModified": "2026-06-26",
@@ -135,7 +135,7 @@
           "name": "Are BCMS and BCM the same thing",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. BCM, business continuity management, is the subject itself: managing continuity. BCMS, business continuity management system, is the management system through which a company runs that subject: policy, roles, plans, exercises, review. In Russian a BCMS is called a continuity of operations management system, SMND. Saying business continuity management, BCM, is correct; implementing a BCMS means starting the cycle, not writing a plan."
+            "text": "No. BCM, business continuity management, is the subject itself: managing continuity. BCMS, business continuity management system, is the management system through which a company runs that subject: policy, roles, plans, exercises, review. In Russian a BCMS is called a continuity of operations management system, SMND. Saying business continuity management, BCM, is correct; implementing a BCMS means starting the cycle, in which the plan is only one part."
           }
         }
       ]
@@ -210,7 +210,7 @@
 <h2 id="zachem">Why owners need it: the cost of downtime</h2>
 <p>Downtime is a concrete amount of money lost. While the business stands still, it earns nothing and still carries its costs: salaries, rent, obligations to customers. A stoppage is often followed by something that hurts more than the direct losses: customers leave for competitors and the reputation suffers.</p>
 <div class="callout"><b>Context for Russia (2025):</b> according to Solar 4RAYS and BI.ZONE, damage to businesses from cyberattacks exceeded <b>RUB 1.5 trillion</b> in 8 months, and <b>47%</b> of successful attacks led to a halt in operations. The minimum total damage from one successful attack on a mid-sized business is estimated at <b>RUB 50 million</b>.</div>
-<p>So for an owner, BCM is a way to express risk in money: what one day of downtime of a key process costs, which scenarios can stop revenue and what to prepare in advance so that this does not happen. It is not paperwork for ticking a box.</p>
+<p>So for an owner, BCM is a way to express risk in money: what one day of downtime of a key process costs, which scenarios can stop revenue and what to prepare in advance so that this does not happen.</p>
 
 <h2 id="komu">Who needs business continuity</h2>
 <p>The short answer: any business for which a stoppage means lost money. But the approach is adapted to the size of the business:</p>
@@ -221,7 +221,7 @@
 </ul>
 
 <h2 id="sostav">What a continuity system is made of</h2>
-<p>One big document on a shelf is not a continuity system. A working system has several connected elements:</p>
+<p>A working continuity system has several connected elements:</p>
 <ul>
   <li><strong>Business impact analysis (BIA).</strong> We identify the critical processes and assess each one in money and in time: how long the company can survive without it.</li>
   <li><strong>Business continuity plan (BCP).</strong> Step-by-step instructions of 2–3 pages for each scenario: who does what, by when, and what replaces the missing link.</li>
@@ -229,21 +229,22 @@
   <li><strong>Exercises and testing.</strong> Only a live exercise shows what really works and what has stayed on paper.</li>
 </ul>
 <p>Each element is covered separately: <a href="en-bia-analiz-vozdeystviya.html">business impact analysis</a>, <a href="en-plan-nepreryvnosti-biznesa.html">business continuity plan</a>, <a href="en-plan-avariynogo-vosstanovleniya.html">disaster recovery plan</a> and <a href="en-ucheniya-po-nepreryvnosti.html">exercises</a>.</p>
+<p>Together these elements form the business continuity management cycle: business impact analysis and <a href="ocenka-riskov-nepreryvnosti.html">continuity risk assessment (in Russian)</a>, then strategies and plans, then exercises and testing, then a review of the results and updated plans. After the review the cycle starts again: processes, suppliers and systems change, and tolerable downtime changes with them. How the cycle is anchored in a management system is covered below, in the section on BCMS.</p>
 
 <h2 id="bcms">BCMS: what a business continuity management system is</h2>
-<p>BCMS stands for business continuity management system. The difference between BCM and BCMS is simple: BCM is the discipline, the subject people work on; the BCMS is the machinery through which a company manages that subject continuously rather than once. Russian documents use the abbreviation SMND for the same thing.</p><p>What the system is made of is set out above. The BCMS adds to those elements the thing that turns them into a system: the cycle.</p><div class="table-wrap"><table class="cmp"><thead><tr><th>BCMS element</th><th>What it means in practice</th></tr></thead><tbody><tr><td>Policy and scope</td><td>A signed document: which sites and processes are covered, and who is accountable</td></tr><tr><td>Roles and authority</td><td>Named people with the authority to declare a crisis and to spend money</td></tr><tr><td>Analysis and plans</td><td>BIA, risk assessment, continuity and recovery plans</td></tr><tr><td>Exercises and checks</td><td>An exercise schedule, reports, and a list of what did not work</td></tr><tr><td>Corrective actions</td><td>Findings from the previous cycle, closed with dates</td></tr><tr><td>Management review</td><td>Decisions by the chief executive at the end of the cycle, not a slide</td></tr></tbody></table></div><p>The requirements for such a system are set out in <a href="en-iso-22301.html">ISO 22301</a>, and in banks the same role is played by the ONiVD plan and the related Bank of Russia procedures. A company with no certification obligations needs the system not for the audit but for one property: without the cycle, plans go stale within a year, and at the moment of disruption they are opened by someone who is not named in them.</p>
+<p>BCMS stands for business continuity management system. The difference between BCM and BCMS is simple: BCM is the discipline, the subject people work on; the BCMS is the machinery through which a company manages that subject continuously, cycle after cycle. Russian documents use the abbreviation SMND for the same thing.</p><p>What the system is made of is set out above. The BCMS adds to those elements the thing that turns them into a system: the cycle.</p><div class="table-wrap"><table class="cmp"><thead><tr><th>BCMS element</th><th>What it means in practice</th></tr></thead><tbody><tr><td>Policy and scope</td><td>A signed document: which sites and processes are covered, and who is accountable</td></tr><tr><td>Roles and authority</td><td>Named people with the authority to declare a crisis and to spend money</td></tr><tr><td>Analysis and plans</td><td>BIA, risk assessment, continuity and recovery plans</td></tr><tr><td>Exercises and checks</td><td>An exercise schedule, reports, and a list of what did not work</td></tr><tr><td>Corrective actions</td><td>Findings from the previous cycle, closed with dates</td></tr><tr><td>Management review</td><td>Decisions by the chief executive at the end of each cycle</td></tr></tbody></table></div><p>The requirements for such a system are set out in <a href="en-iso-22301.html">ISO 22301</a>, and in banks the same role is played by the <a href="en-onivd-ponivd.html">ONiVD plan</a> and the related Bank of Russia procedures. A company with no certification obligations needs the system for one property: without the cycle, plans go stale within a year, and at the moment of disruption they are opened by someone who is not named in them.</p>
 <h2 id="kto-otvechaet">Who is responsible for continuity in a company</h2>
-<p>The most common mistake is to put the IT director in charge. The logic is clear: systems are what stop most often, so let IT handle it. But the IT director has no authority to decide which process to restore first if there are resources for only one. That decision is about money and obligations to customers. It is not a decision about servers.</p>
-<p>A working set-up looks like this. The <strong>process owner</strong> is the head of a business area who is responsible for a specific business process and knows what will happen if the process stops for a day. The process owner names the acceptable downtime and confirms it with their signature. The <strong>continuity coordinator</strong> is the person who puts the whole picture together, maintains the register and prepares exercises. In a company of up to a thousand people this is usually combined with another role. It is not a separate full-time position. The <strong>sponsor</strong> is a member of the management board or the owner, who protects the budget and settles disputes over priorities.</p>
+<p>The most common mistake is to put the IT director in charge. The logic is clear: systems are what stop most often, so let IT handle it. But the IT director has no authority to decide which process to restore first if there are resources for only one. That decision is about money and obligations to customers.</p>
+<p>A working set-up looks like this. The <strong>process owner</strong> is the head of a business area who is responsible for a specific business process and knows what will happen if the process stops for a day. The process owner names the acceptable downtime and confirms it with their signature. The <strong>continuity coordinator</strong> is the person who puts the whole picture together, maintains the register and prepares exercises. In a company of up to a thousand people this is usually combined with another role. The <strong>sponsor</strong> is a member of the management board or the owner, who protects the budget and settles disputes over priorities.</p>
 <p>The <strong>crisis team</strong> is a separate matter. It is not the same people in the same roles. The team needs a decision-maker, a liaison with IT, a communicator and a person who keeps the event log. The team's membership and how it is convened are described in advance. Otherwise the first hours are spent working out who is in charge. More in the article on the <a href="en-antikrizisnyy-plan-kompanii.html">company crisis plan</a>.</p>
 
 <h2 id="priznaki">How to tell a working system from a paper one</h2>
 <p>Documents can be bought or downloaded, and on the surface they will look decent. The difference shows in a few signs that are easy to check yourself.</p>
 <ul>
-<li><strong>The business set the recovery time objective (RTO).</strong> If the RTO figures were set by a system administrator based on what the hardware can do, they describe the current state instead of a business requirement.</li>
+<li><strong>The business set the recovery time objective (RTO).</strong> If the RTO figures were set by a system administrator based on what the hardware can do, they describe the current state, and the business requirement still has to be set.</li>
 <li><strong>The plan fits into the actions of the first hours.</strong> A thick document that nobody will open in a crisis is useless. A working plan starts with one page of specific steps.</li>
 <li><strong>Exercises have been held, and something changed as a result.</strong> Exercises after which not a single item of the plan changed were most likely a formality.</li>
-<li><strong>Backups have been restored as well as made.</strong> A copy from which no system has ever been restored is only an assumption. It guarantees nothing.</li>
+<li><strong>Backups have been restored as well as made.</strong> A copy from which no system has ever been restored is only an assumption.</li>
 <li><strong>External dependencies are covered.</strong> If the plan says nothing about suppliers, communication channels and contractors, its scope is incomplete. See the articles on <a href="en-poterya-postavshchika.html">supplier loss</a> and <a href="en-edinaya-tochka-otkaza.html">single points of failure</a>.</li>
 </ul>
 <p>The <a href="en-chek-list-gotovnosti-k-krizisu.html">crisis readiness checklist</a> helps you check yourself quickly against all these points.</p>
@@ -261,7 +262,7 @@
 
 
 <h2 id="faq">Frequently asked questions</h2>
-<div class="faq"><div class="q">What business continuity means in plain language</div><p>It is the answer to the question “what will we do tomorrow morning if the warehouse burns down or the server goes down tonight?” If the answer is written down, tested and known to people, you have continuity. If the answer is “we will figure it out”, you do not, however thick your documents are.</p></div><div class="faq"><div class="q">How to assess business continuity risks</div><p>Five steps: a list of critical processes; the maximum tolerable period of disruption for each; a list of threats that can stop the process; a rating of probability and impact on scales; a decision on each risk: a plan, a backup, insurance or acceptance. The method, the scales and a template are explained in the article <a href="ocenka-riskov-nepreryvnosti.html">business continuity risk assessment (in Russian)</a>.</p></div><div class="faq"><div class="q">Is BCM the same as business continuity management?</div><p>Yes. BCM is the English abbreviation for business continuity management. The Russian terms translate as business continuity management or operational continuity management. In banking documents the same thing is called operational continuity and recovery (ONiVD).</p></div><div class="faq"><div class="q">Is there a course on business continuity?</div><p>Yes, the ERGP (Enterprise Resilience Governance Professional) certification course in business resilience governance: 123 chapters, six modules, start on any day. The programme and terms are on the <a href="en-onlajn-kurs.html">“ERGP certification”</a> page.</p></div><div class="faq"><div class="q">Are BCMS and BCM the same thing</div><p>No. BCM, business continuity management, is the subject itself: managing continuity. BCMS, business continuity management system, is the management system through which a company runs that subject: policy, roles, plans, exercises, review. In Russian a BCMS is called a continuity of operations management system, SMND. Saying business continuity management, BCM, is correct; implementing a BCMS means starting the cycle, not writing a plan.</p></div><h3>Where should you start with BCM implementation?</h3><p>With a quick assessment. Then you list the critical processes and calculate the cost of one day of downtime. After that you write the plan and run exercises.</p>
+<div class="faq"><div class="q">What business continuity means in plain language</div><p>It is the answer to the question “what will we do tomorrow morning if the warehouse burns down or the server goes down tonight?” If the answer is written down, tested and known to people, you have continuity. If the answer is “we will figure it out”, you do not, however thick your documents are.</p></div><div class="faq"><div class="q">How to assess business continuity risks</div><p>Five steps: a list of critical processes; the maximum tolerable period of disruption for each; a list of threats that can stop the process; a rating of probability and impact on scales; a decision on each risk: a plan, a backup, insurance or acceptance. The method, the scales and a template are explained in the article <a href="ocenka-riskov-nepreryvnosti.html">business continuity risk assessment (in Russian)</a>.</p></div><div class="faq"><div class="q">Is BCM the same as business continuity management?</div><p>Yes. BCM is the English abbreviation for business continuity management. The Russian terms translate as business continuity management or operational continuity management. In banking documents the same thing is called operational continuity and recovery (ONiVD).</p></div><div class="faq"><div class="q">Is there a course on business continuity?</div><p>Yes, the ERGP (Enterprise Resilience Governance Professional) certification course in business resilience governance: 123 chapters, six modules, start on any day. The programme and terms are on the <a href="en-onlajn-kurs.html">“ERGP certification”</a> page.</p></div><div class="faq"><div class="q">Are BCMS and BCM the same thing</div><p>No. BCM, business continuity management, is the subject itself: managing continuity. BCMS, business continuity management system, is the management system through which a company runs that subject: policy, roles, plans, exercises, review. In Russian a BCMS is called a continuity of operations management system, SMND. Saying business continuity management, BCM, is correct; implementing a BCMS means starting the cycle, in which the plan is only one part.</p></div><h3>Where should you start with BCM implementation?</h3><p>With a quick assessment. Then you list the critical processes and calculate the cost of one day of downtime. After that you write the plan and run exercises.</p>
 
 
 <div class="inset cta">

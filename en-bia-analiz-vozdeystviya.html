@@ -12,7 +12,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Business impact analysis: method, how to run it, template</title>
-<meta name="description" content="What a BIA (business impact analysis) is, why you need it and how to run it: critical processes, RTO and RPO, downtime cost. Method and template in plain language.">
+<meta name="description" content="What BIA, business impact analysis, is and how to run it: critical processes, MTPD, RTO and RPO, cost of downtime. A completed form example and the bia-forma.xlsx template, no sign-up.">
 <meta name="keywords" content="business impact analysis, BIA, RTO, RPO, critical processes, cost of downtime">
 <meta name="author" content="Evgeny Telenkov">
 <meta name="robots" content="index, follow">
@@ -24,13 +24,13 @@
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://bcm.risk-place.ru/en-bia-analiz-vozdeystviya.html">
 <meta property="og:title" content="Business impact analysis (BIA): how to run it">
-<meta property="og:description" content="What a BIA (business impact analysis) is, why you need it and how to run it: critical processes, RTO and RPO, downtime cost. Method and template in plain language.">
+<meta property="og:description" content="What BIA, business impact analysis, is and how to run it: critical processes, MTPD, RTO and RPO, cost of downtime. A completed form example and the bia-forma.xlsx template, no sign-up.">
 <meta property="og:image" content="https://bcm.risk-place.ru/en-bia-analiz-vozdeystviya.png">
 <meta property="og:site_name" content="risk-place.ru">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Business impact analysis (BIA): how to run it">
-<meta name="twitter:description" content="What a BIA (business impact analysis) is, why you need it and how to run it: critical processes, RTO and RPO, downtime cost. Method and template in plain language.">
+<meta name="twitter:description" content="What BIA, business impact analysis, is and how to run it: critical processes, MTPD, RTO and RPO, cost of downtime. A completed form example and the bia-forma.xlsx template, no sign-up.">
 <meta name="twitter:image" content="https://bcm.risk-place.ru/en-bia-analiz-vozdeystviya.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -44,7 +44,7 @@
       "@type": "Article",
       "@id": "https://bcm.risk-place.ru/en-bia-analiz-vozdeystviya.html#article",
       "headline": "Business impact analysis (BIA): how to run it",
-      "description": "What a BIA (business impact analysis) is, why you need it and how to run it: critical processes, RTO and RPO, downtime cost. Method and template in plain language.",
+      "description": "What BIA, business impact analysis, is and how to run it: critical processes, MTPD, RTO and RPO, cost of downtime. A completed form example and the bia-forma.xlsx template, no sign-up.",
       "image": "https://bcm.risk-place.ru/bia-analiz-vozdeystviya.png",
       "datePublished": "2026-06-28",
       "dateModified": "2026-06-28",
@@ -121,6 +121,14 @@
             "@type": "Answer",
             "text": "Critical processes are the output of the impact analysis. A BIA assesses what happens when each process stops, and this assessment splits processes into critical, important and other. Without a BIA, the list of critical processes is drawn up by gut feeling. Such a list contains the processes people notice, and these are not always the ones that cost the most."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What tasks the business impact analysis process includes",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four tasks: identify critical processes and the order of their recovery, assess downtime damage over time, set MTPD, RTO and RPO confirmed by the owners, and find dependencies on systems, people, sites and suppliers."
+          }
         }
       ]
     }
@@ -160,6 +168,7 @@
     <a href="#kto-nazyvaet">Who sets the RTO and why IT should not</a>
     <a href="#oshibki-bia">Five mistakes that make the analysis worthless</a>
     <a href="#chto-poluchaetsya">What you get at the end</a>
+    <a href="#primer">Form example</a>
     <a href="#shablon">BIA form: Excel template</a>
     <a href="#faq">Frequently asked questions</a>
   </nav>
@@ -206,11 +215,14 @@
 <p>The last point usually turns out to be the most useful. The gap between the declared RTO and the real ability to recover can only be checked in practice, through <a href="en-ucheniya-po-nepreryvnosti.html">exercises</a> and a <a href="en-stress-test-nepreryvnosti.html">stress test</a>. What to do with the results next is covered in the articles on <a href="en-kak-izmerit-ustojchivost-biznesa.html">how to measure business resilience</a> and <a href="en-rezervnyy-plan-biznesa.html">the business backup plan</a>.</p>
 <p>BIA results are the input for the <a href="en-plan-nepreryvnosti-biznesa.html">business continuity plan (BCP)</a> and a mandatory element of the <a href="en-iso-22301.html">ISO 22301</a> standard. Without a BIA you cannot set recovery priorities.</p>
 
+<h2 id="primer">Example of a completed BIA form</h2>
+<p>Three processes of a manufacturing company with revenue of about RUB 6 billion a year. The figures are illustrative; the reasoning is real: the process owner names the damage for each time horizon, and MTPD, RTO and RPO follow from it.</p><div class="table-wrap"><table class="cmp"><thead><tr><th>Indicator</th><th>Product shipment</th><th>Supplier payments</th><th>Recruitment</th></tr></thead><tbody><tr><td>Damage after 4 hours</td><td>RUB 2 million, trucks delayed</td><td>none</td><td>none</td></tr><tr><td>Damage after 1 day</td><td>RUB 16 million, contract penalties</td><td>RUB 0.5 million, late payment interest</td><td>none</td></tr><tr><td>Damage after 1 week</td><td>loss of key customers</td><td>raw material supplies stop</td><td>hiring delayed</td></tr><tr><td>MTPD</td><td>2 days</td><td>5 working days</td><td>1 month</td></tr><tr><td>RTO</td><td>8 hours</td><td>2 working days</td><td>2 weeks</td></tr><tr><td>RPO</td><td>1 hour (order data)</td><td>1 working day</td><td>1 week</td></tr><tr><td>Minimum level</td><td>60% of shipments, key customers only</td><td>payments to critical suppliers</td><td>none</td></tr><tr><td>Dependencies</td><td>ERP, warehouse, carriers, weighbridge</td><td>bank client system, ERP, treasurer</td><td>HR system</td></tr><tr><td>Workaround</td><td>manual waybills from a template, phone calls to carriers</td><td>manual payments in the bank client system from two laptops</td><td>not needed</td></tr></tbody></table></div><p>Conclusion from the example: shipment is recovered first, and its RTO of 8 hours sets the IT requirement for ERP and the warehouse. Recruitment is not on the list of critical processes. The consolidated list of such processes is kept in the <a href="en-reestr-kriticheskih-processov.html">critical process register</a>, and the timings for systems are collected in the <a href="matrica-rto-rpo.html">RTO and RPO matrix (in Russian)</a>.</p>
 <h2 id="shablon">BIA form: Excel template</h2>
 <p>The form follows the steps from the section “How to run a BIA”, in more detail: five time horizons (from 4 hours to a month), five types of impact, MTPD, RTO, RPO, minimum level, dependencies and workaround mode.</p>
 <div class="inset"><p><b>Download the template.</b> A “BIA” sheet with 22 columns and an example, a “Scale” sheet with 1–5 assessment criteria, and a “Summary” sheet for approval by the management board. xlsx format.</p><div class="btns"><a class="btn navy" href="files/bia-forma.xlsx" download>Download xlsx (bia-forma.xlsx, in Russian)</a></div><p class="note">The process owner fills it in during an interview of about one hour. The results go into the <a href="matrica-rto-rpo.html">RTO and RPO matrix (in Russian)</a>. No registration, no forms. If you need the template adapted to your organisation, or want to run a review with it, write to us: <a href="en-dlya-kompanij.html">how we do it and how long it takes</a>.</p></div>
+<div class="inset cta"><h3>Next step: from the form to the plan</h3><p>Once the BIA is completed for the key processes, the next documents are the critical process register with recovery priorities and the RTO and RPO matrix for IT. If you want to go all the way from BIA to a tested plan in one project, see how turnkey implementation works.</p><div class="btns"><a href="en-reestr-kriticheskih-processov.html" class="btn gold" onclick="try{ym(110579884,'reachGoal','next_step')}catch(e){}">Critical process register →</a><a href="en-bcm-pod-klyuch.html" class="btn line" onclick="try{ym(110579884,'reachGoal','next_step')}catch(e){}">Turnkey BCM →</a></div></div>
 <h2 id="faq">Frequently asked questions</h2>
-<div class="faq"><div class="q">What is a rapid BIA</div><p>A shortened impact analysis, done in one or two working days for ten to fifteen key processes instead of the full list. It is enough to see which processes are critical and where to start the plan. The full BIA comes later, based on the results of the rapid assessment.</p></div><div class="faq"><div class="q">Business impact analysis and critical processes: how they are linked</div><p>Critical processes are the output of the impact analysis. A BIA assesses what happens when each process stops, and this assessment splits processes into critical, important and other. Without a BIA, the list of critical processes is drawn up by gut feeling. Such a list contains the processes people notice, and these are not always the ones that cost the most.</p></div><h3>How does a BIA differ from a risk assessment?</h3><p>A risk assessment answers “what can happen and how likely is it?” A BIA answers “how much will it hurt if the process stops, and how quickly must it be restored?” In BCM the two are used together.</p>
+<div class="faq"><div class="q">What is a rapid BIA</div><p>A shortened impact analysis, done in one or two working days for ten to fifteen key processes instead of the full list. It is enough to see which processes are critical and where to start the plan. The full BIA comes later, based on the results of the rapid assessment.</p></div><div class="faq"><div class="q">Business impact analysis and critical processes: how they are linked</div><p>Critical processes are the output of the impact analysis. A BIA assesses what happens when each process stops, and this assessment splits processes into critical, important and other. Without a BIA, the list of critical processes is drawn up by gut feeling. Such a list contains the processes people notice, and these are not always the ones that cost the most.</p></div><div class="faq"><div class="q">What tasks the business impact analysis process includes</div><p>Four tasks: identify critical processes and the order of their recovery, assess downtime damage over time, set MTPD, RTO and RPO confirmed by the owners, and find dependencies on systems, people, sites and suppliers.</p></div><h3>How does a BIA differ from a risk assessment?</h3><p>A risk assessment answers “what can happen and how likely is it?” A BIA answers “how much will it hurt if the process stops, and how quickly must it be restored?” In BCM the two are used together.</p>
 <h3>Can a small company run a BIA?</h3><p>Yes. Take 3–5 key processes, assess the impact of their downtime over time and set target recovery times. This can be done in one working day.</p>
 
 
